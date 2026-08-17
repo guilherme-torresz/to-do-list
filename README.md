@@ -6,6 +6,7 @@ O projeto foi desenvolvido como exercício prático para área de front-end.
 
 🔗 **Você pode ver o projeto funcionando com apenas um clique:** [guilherme-torresz.github.io/to-do-list](https://guilherme-torresz.github.io/to-do-list/)
 
+![Demonstração do projeto](img/demo.gif)
 ---
 ##  Funcionalidades
 
